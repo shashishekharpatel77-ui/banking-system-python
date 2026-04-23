@@ -1,7 +1,7 @@
 # Banking System Project
 
 My name is Shashi Shekhar Patel.
-I am a 4th semester student of B.Tech CSE Core.
+I am a student of B.Tech CSE Core.
 
 This project is based on Object-Oriented Programming (OOP) in Python.
 
